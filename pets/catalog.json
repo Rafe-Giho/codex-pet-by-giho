@@ -1,0 +1,16 @@
+{
+  "pets": [
+    {
+      "id": "bitdori",
+      "displayName": "Bitdori",
+      "description": "A compact bilingual Codex companion for focused, practical work.",
+      "path": "pets/bitdori"
+    },
+    {
+      "id": "blue-proof-penguin",
+      "displayName": "Blue Proof Penguin",
+      "description": "A pixel-art blue-hooded penguin Codex pet that values practical fixes, exact logs, and real verification.",
+      "path": "pets/blue-proof-penguin"
+    }
+  ]
+}
